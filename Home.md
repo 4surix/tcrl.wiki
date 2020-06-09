@@ -16,14 +16,14 @@ La documentation se comporte principalement sur la partie langage, mais je ferai
 ## Les pages (Partie programmation)
 
 - Base
-    - [Installation](https://github.com/4surix/txtcr/wiki/Installation)
-    - [Modules/Importations](https://github.com/4surix/txtcr/wiki/Module_Importation)
-    - [Types](https://github.com/4surix/txtcr/wiki/Types)
+    - [Installation](https://github.com/4surix/tcrl/wiki/Installation)
+    - [Modules/Importations](https://github.com/4surix/tcrl/wiki/Module_Importation)
+    - [Types](https://github.com/4surix/tcrl/wiki/Types)
 
 - Conditions
-    - [Syntaxe](https://github.com/4surix/txtcr/wiki/Condition)
-    - [Comparaisons](https://github.com/4surix/txtcr/wiki/Comparaisons)
-    - [Actions](https://github.com/4surix/txtcr/wiki/Actions)
+    - [Syntaxe](https://github.com/4surix/tcrl/wiki/Condition)
+    - [Comparaisons](https://github.com/4surix/tcrl/wiki/Comparaisons)
+    - [Actions](https://github.com/4surix/tcrl/wiki/Actions)
 
 - Calcul
-    - [Opérations](https://github.com/4surix/txtcr/wiki/Op%C3%A9rations)
+    - [Opérations](https://github.com/4surix/tcrl/wiki/Op%C3%A9rations)
